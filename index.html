@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروش آنلاین کتب درسی و غیر درسی</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css">          
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">  
+</head>
+<body>
+  <header>
+    <img src="./images/top-banner.jpg" alt="banner" class="img-fluid  d-none d-md-block">
+
+
+<!----------------------------- نوار منوی تولید شده در پودمان 2- واحدکار 2 -------------------->
+<!--
+        <nav class="top-menu">
+            <ul>
+                <li><a href="#"> باشگاه مشتریان </a></li>
+                <li><a href="#"> وبلاگ </a></li>
+                <li><a href="#"> پیشنهاد طلایی </a></li>
+                <li><a href="#"> آموزش خرید </a></li>
+                <li><a href="#"> پیگیری سفارش </a></li>
+            </ul>
+            <div class="user-actions">
+                <a href="login.html"> ورود | ثبت نام </a>
+                <a href="#">
+                    <img src="./images/shopping-cart.svg" alt="">
+                </a>
+            </div>              
+        </nav>
+      -->
+ <!-------------------نوار منوی تولید شده در پودمان 3- واحد کار 1 (بوت استرپ)  ------------------>
+  <nav class="navbar navbar-expand-md navbar-light">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                                     data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse"> 
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="#" 
+                         id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+            دسته‌بندی‌ محصولات    </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#"> کتب درسی</a></li>
+                <li><a class="dropdown-item" href="#">  کتاب کمک درسی</a></li>
+                <li><a class="dropdown-item" href="#"> کتاب کنکور </a></li>
+                <li><a class="dropdown-item" href="#">کتاب داستان</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"> <a class="nav-link" href="#"> باشگاه مشتریان</a> </li>
+            <li class="nav-item"> <a class="nav-link" href="#">وبلاگ </a> </li>
+            <li class="nav-item"> <a class="nav-link" href="#">پیشنهاد طلایی</a> </li>
+            <li class="nav-item"> <a class="nav-link" href="#">آموزش خرید </a> </li>
+            <li class="nav-item"> <a class="nav-link" href="#">پیگیری سفارش  </a> </li>
+          </ul>
+        </div>
+    </div>
+  </nav>
+
+  </header>
+  
+  <main>
+  <!-------------------------------------- carousel --------------------------------------->
+  <!--------------------------- پودمان 3 - واحدکار بوت استرپ --------------------------------------->
+  <div id="banners" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="./images/slide1.png" class="d-block w-100" alt="...">
+        </div>
+        
+        <div class="carousel-item">
+            <img src="./images/slide2.png" class="d-block w-100" alt="...">
+        </div>
+    
+        <div class="carousel-item">
+            <img src="./images/slide3.png" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" 
+                                            data-bs-target="#banners" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" 
+                                            data-bs-target="#banners" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+  </button>
+
+  </div> 
+
+<!-------------------------------------جدیدترین محصولات------------------------>
+<!----------------------------پودمان 2- واحد کار 2 ------------------------------->
+
+  <section class="product-section">
+      <h2> جدیدترین محصولات</h2>
+      <div class="products">
+          <div class="product-card">
+              <a href="#">
+                  <img src="./images/Basic-Technical-Knowledge.jpg" alt="کتاب دانش فنی پایه">
+                  <h3> دانش فنی پایه</h3>
+                  <p> 170 هزارتومان </p>
+              </a>
+          </div>
+          <div class="product-card">
+              <a href="#">
+                  <img src="./images/Computer-Aided-Design.jpg" alt="کتاب نقشه‌کشی رایانه‌ای">
+                  <h3>نقشه‌کشی رایانه‌ای</h3>
+                  <p> 170 هزارتومان </p>
+              </a>
+          </div>
+          <div class="product-card">
+              <a href="#">
+                  <img src="./images/it-service-delivery.jpg" alt="کتاب ارائه دهنده خدمات رایانه‌ای">
+                  <h3>ارائه دهنده خدمات رایانه‌ای</h3>
+                  <p> 170 هزارتومان </p>
+              </a>
+          </div>
+          <div class="product-card">
+              <a href="#">                
+                  <img src="./images/system-maintenance.jpg" alt="کتاب نگهداری سیستم‌های رایانه‌ای">
+                  <h3>نگهداری سیستم‌های رایانه‌ای</h3>
+                  <p> 170 هزارتومان </p>
+              </a>
+          </div>
+      </div>
+  </section>
+
+<!---------------------------------------معرفی فروشگاه ------------------------>
+<!-------------پودمان 3 واحد کار بوت استرپ ---------------------------------------->
+<!-------------اگر از بوت استرپ فارسی استفاده می کنید کلاس تکست-اند لازم نیست ------>
+
+  <article class="container-sm mx-auto p-3 bg-light text-secondary text-start rounded my-5 border">
+    <h1 class="text-primary fs-3">فروشگاه اینترنتی مرجع نو </h1>
+    <p class="justify">
+    فروشگاه مرجع نو فعالیت خود را از سال 1404 به صورت رسمی آغاز کرده است. این فروشگاه با 
+    <strong>ارائه طیف گسترده ای از کتابها، قیمت‌های مناسب، تخفیف‌های ویژه، خدمات مشتریان و ارسال سریع به سراسر کشور</strong>
+    ، به یکی از محبوب ترین فروشگاه های آنلاین کتاب در ایران تبدیل شده است.
+        
+    </p>
+
+    <h2 class="text-primary fs-5"> مرجع تخصصی کتابهای درسی و کمک آموزشی</h2>
+    <p class="justify">
+        مرجع نو افتخار دارد که در مدتی کوتاه رضایت مشتریان بسیاری را به خود جلب نماید. مرجع نو یک فروشگاه آنلاین معتبر در زمینه عرضه کتابهای درسی و کمک درسی است.
+    </p>
+
+    <h2 class="text-primary fs-5">پشتیبانی حرفه‌ای؛ همراه شما در تمام مراحل</h2>
+    <p class="justify">
+تجربه خرید اینترنتی کتاب در مرجع نو، تنها با یک کلیک روی دکمه «افزودن به سبد خرید» پایان نمی‌پذیرد. تیم پشتیبانی مرجع نو از 
+<strong>شنبه تا پنج شنبه آماده پاسخگویی به سوالات، پیگیری سفارشات و رفع مشکلات مشتریان</strong>
+ است.     
+</p>
+  </article>
+
+</main>
+
+<!-------------------------طراحی فوتر- مبحث گرید بوت استرپ ------------------------->
+<footer class="mt-5 bg-light py-3">
+<div class="container mx-auto">
+    <div class="row">
+      
+        <div class="footer-col col-md-6  col-lg-3"> 
+          <p class="fw-bold fs-5"> خدمات مشتریان </p>
+          <p> <a href="./faq.html"> پرسش های متداول </a> </p>
+          <p> <a href="#"> راهنمای خرید </a> </p>
+          <p> <a href="#"> شرایط بازگشت کالا </a> </p>
+        </div>
+
+        <div class="footer-col col-md-6  col-lg-3"> 
+          <p class="fw-bold fs-5"> شبکه‌های اجتماعی </p>
+          <div class="social-network-icons">
+            <a href="#"> <i class="bi bi-instagram fs-4"> </i> </a>
+            <a href="#"> <i class="bi bi-twitter fs-4 ms-4"> </i> </a>
+            <a href="#"> <i class="bi bi-telegram fs-4 ms-4"> </i> </a>
+            <a href="#"> <i class="bi bi-linkedin fs-4 ms-4"> </i> </a>
+          </div>
+        </div>
+
+        <div class="footer-col col-md-6  col-lg-3"> 
+          <p class="fw-bold fs-5"> درباره ما </p>
+          <p> <a href="#"> مرجع نو در یک نگاه </a> </p>
+          <p> <a href="#"> اهداف و تعهدات </a> </p>
+          <p> <a href="#"> سوالات متداول </a> </p>
+        </div>    
+
+        <div class="footer-col col-md-6 col-lg-3"> 
+          <p class="fw-bold fs-5"> ارتباط با ما </p>
+          <p> تلفن: 12345678-021 </p>
+          <p> ایمیل: info@marjaeno.com </p>
+          <p> ساعت پاسخگویی: شنبه تا چهارشنبه 9 الی 17 </p>
+        </div>
+
+    </div>
+</div>
+<p> کلیه حقوق مادی و معنوی سایت متعلق به سایت مرجع نو است </p>
+</footer>
+
+
+<script src="./js/bootstrap.bundle.js"></script>
+
+</body
+</html>
+
+
+

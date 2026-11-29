@@ -1,0 +1,162 @@
+@font-face {
+    font-family: yekan;
+    src: url(./Yekan.ttf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: yekan;
+}
+
+.top-menu {
+    max-width: 1200px;
+    /* حداکثر پهنای لایه منو  */
+    height: 55px;
+    margin: 0 auto;
+    /* قرار دادن لایه منو در وسط صفحه در راستای افق */
+    padding: 0 30px;
+    /* ایجاد فضای خالی اضافی در سمت چپ و راست لایه، برای پهنای کمتر از 1200 */
+    display: flex;
+    justify-content: space-between;
+    /*top-menu چینش دو عنصر لیست و یوزراکشن در طرفین لایه  */
+    align-items: center;
+    /* تنظیم تراز در راستای عمود بر محور اصلی */
+}
+
+.top-menu ul {
+    height: 100%;
+    /* ارتفاع لیست برابر 100% عنصر والد: 55 پیکسل */
+    list-style: none;
+    /*  پنهان شدن گلوله‌ها  */
+    padding: 0;
+    /* حذف پدینگ پیش فرض لیست */
+    margin: 0;
+    /* حذف مارجین پیش فرض لیست */
+    display: flex;
+    /* بکارگیری فلکس برای چیدمان عناصر */
+    flex-direction: row;
+    /*  چینش عناصر منو به صورت افقی */
+    justify-content: center;
+    /* چینش در وسط عنصر والد در راستای افقی*/
+    align-items: center;
+    /* تعیین تراز لیست در راستای عمود بر محور اصلی*/
+    gap: 30px;
+    /* فاصله بین گزینه‌ها */
+}
+
+.top-menu a {
+    text-decoration: none;
+}
+
+.user-actions {
+    display: flex;
+    /* تنظیم چیدمان عناصر ناحیه یوزراکشن- چیدمان پیش فرض: افقی */
+    align-items: center;
+    /* تعیین تراز در راستای عمود بر محور اصلی */
+    gap: 30px;
+    /* فاصله بین گزینه‌ها */
+}
+
+.user-actions img {
+    width: 25px;
+    /* پهنای تصویر سبد خرید */
+}
+
+.product-section {
+    max-width: 1200px;
+    margin: 20px auto;
+    /* background: rgb(252, 219, 224);   */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.product-section h2 {
+    text-align: center;
+    color: blue;
+    padding-bottom: 20px;
+}
+ 
+    .products {
+   
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+        
+
+.products img {
+    width: 170px;
+    border-radius: 5px;
+}
+
+.product-card {
+    border: 2px solid rgb(214, 231, 236);
+    border-radius: 5px;
+    padding: 10px 30px 0;
+}
+
+.product-card a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+
+.product-card h3 {
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+/*
+article{
+    width:75%;
+}
+@media (max-width:600px){
+    article{
+    width:90%;
+    }
+}*/
+
+footer a {
+    text-decoration: none;
+    color: black;
+}
+
+footer>p {
+    text-align: center;
+    border-top: 1px solid lightgray;
+}
+
+@media (max-width:600px) {
+    .footer-col {
+        text-align: center;
+        /* تنظیم عناصر فوتر در وسط صفحه موبایل  */
+        padding: 10px 0;
+        /*  ایجاد فضای خالی اضافی در بالا و پایین هر سلول فوتر  */
+    }
+
+
+
+    /* ------------------  به دلیل اینکه تول بار وارد مطالعه آزاد شده پس کد زیر هم حذف می شود ------------------*/
+    /* footer > p{
+        position:relative;                   
+        bottom:20px;
+        padding:10px 0;
+        } */
+}
+
+
+/*--- اگر از بوت استرپ انگلیسی استفاده می کنید کد زیر را برای اصلاح محل دکمه استفاده کنید */
+
+.accordion-button::after {
+    position: absolute;
+    left: 20px;
+}
